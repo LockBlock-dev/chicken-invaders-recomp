@@ -1,0 +1,40 @@
+# Original proprietary material & IDA databases
+original/
+*.i64
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.dat
+*.exe
+*.hst
+
+# Downloaded toolchain inputs & local notes
+archive/
+
+# Borland build outputs (any probe/link run drops these in its cwd)
+*.obj
+*.tds
+*.map
+*.ilc
+*.ild
+*.ilf
+*.ils
+*.dll
+*.o
+*.lst
+*.dcu
+*.drc
+*.log
+*.norm
+*.diff
+*.failed*
+
+# Build-output directories
+build/
+__pycache__/
+*.pyc
+
+.cache/
+
